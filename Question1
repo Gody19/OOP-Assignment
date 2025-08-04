@@ -1,0 +1,24 @@
+class Smartphone:
+    def __init__(self, brand, model, storage_gb, battery_mah):
+        self.brand = brand
+        self.model = model
+        self.storage_gb = storage_gb
+        self.battery_mah = battery_mah
+        self.is_on = False
+        self.installed_apps = []
+    
+    def power_on(self):
+        if not self.is_on:
+            self.is_on = True
+            return f"{self.brand} {self.model} is powering on!"
+        return "Phone is already on."
+    
+    def power_off(self):
+        if self.is_on:
+            self.is_on = False
+            return "Phone is powering off."
+        return "Phone is already off."
+    
+    def install_app(self, app_name):
+        if app_name not in self.installed_apps:
+            self.installed_apps.append(app_name

@@ -1,0 +1,38 @@
+class Animal:
+    def __init__(self, name):
+        self.name = name
+    
+    def move(self):
+        raise NotImplementedError("Subclasses must implement this method")
+
+
+class Dog(Animal):
+    def move(self):
+        return f"{self.name} the dog is running! 🐕"
+
+
+class Fish(Animal):
+    def move(self):
+        return f"{self.name} the fish is swimming! "
+
+
+class Bird(Animal):
+    def move(self):
+        return f"{self.name} the bird is flying! "
+
+
+class Snake(Animal):
+    def move(self):
+        return f"{self.name} the snake is slithering! "
+
+
+# Testing polymorphism
+animals = [
+    Dog("Buddy"),
+    Fish("Nemo"),
+    Bird("Sky"),
+    Snake("Viper")
+]
+
+for animal in animals:
+    print(animal.move())Q
